@@ -18,6 +18,6 @@
     "description": "A row of icon buttons that launch applications.",
     "category": "Launcher",
     "allowMultiple": false,
-    "defaultSection": "centerEnd"
+    "defaultSection": "center"
   }
 }
