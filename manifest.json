@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "shaun.app-shortcuts",
+  "name": "App Shortcuts",
+  "version": "2.0.0",
+  "author": "Shaun",
+  "license": "MIT",
+  "description": "One bar button that opens a searchable panel of app shortcuts, with add/remove management.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "App Shortcuts",
+    "description": "A row of icon buttons that launch applications.",
+    "category": "Launcher",
+    "allowMultiple": false,
+    "defaultSection": "centerEnd"
+  }
+}
